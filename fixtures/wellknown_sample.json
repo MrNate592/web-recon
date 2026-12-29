@@ -1,0 +1,6 @@
+[
+  {"url": "https://www.example.com/robots.txt", "method": "GET", "params": [], "auth_required": false, "source": "spec"},
+  {"url": "https://api.example.com/openapi.json", "method": "GET", "params": [], "auth_required": false, "source": "spec"},
+  {"url": "https://staging.example.com/swagger-ui/", "method": "GET", "params": [], "auth_required": false, "source": "spec"},
+  {"url": "https://admin.example.com/.well-known/security.txt", "method": "GET", "params": [], "auth_required": true, "source": "spec"}
+]

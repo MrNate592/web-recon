@@ -1,0 +1,38 @@
+[
+  {
+    "host": "www.example.com",
+    "url": "https://www.example.com",
+    "status_code": 200,
+    "title": "Example Domain",
+    "tech": ["nginx:1.18.0"],
+    "header": {"server": "nginx/1.18.0"},
+    "tls": {"issuer": "R3", "not_after": "2026-01-01"}
+  },
+  {
+    "host": "api.example.com",
+    "url": "https://api.example.com",
+    "status_code": 200,
+    "title": "",
+    "tech": ["Express"],
+    "header": {"server": "Express"},
+    "tls": null
+  },
+  {
+    "host": "staging.example.com",
+    "url": "https://staging.example.com",
+    "status_code": 200,
+    "title": "Staging - Internal Build",
+    "tech": ["Apache:2.4.41", "PHP:7.2.0"],
+    "header": {"server": "Apache/2.4.41"},
+    "tls": null
+  },
+  {
+    "host": "admin.example.com",
+    "url": "https://admin.example.com",
+    "status_code": 401,
+    "title": "Admin Login",
+    "tech": ["nginx"],
+    "header": {"server": "nginx", "www-authenticate": "Basic"},
+    "tls": null
+  }
+]

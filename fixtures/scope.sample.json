@@ -1,0 +1,6 @@
+{
+  "domains": ["*.example.com", "example.com"],
+  "ip_ranges": [],
+  "exclude_domains": ["internal-excluded.example.com"],
+  "exclude_ip_ranges": []
+}

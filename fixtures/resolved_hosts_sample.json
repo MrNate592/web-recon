@@ -1,0 +1,7 @@
+[
+  {"name": "example.com", "ips": ["93.184.216.34"], "cdn": null, "ports": [], "wildcard_dns": false, "source": "scope"},
+  {"name": "www.example.com", "ips": ["93.184.216.34"], "cdn": null, "ports": [], "wildcard_dns": false, "source": "subfinder+crtsh"},
+  {"name": "api.example.com", "ips": ["203.0.113.10"], "cdn": null, "ports": [], "wildcard_dns": false, "source": "subfinder+crtsh"},
+  {"name": "staging.example.com", "ips": ["203.0.113.20"], "cdn": null, "ports": [], "wildcard_dns": false, "source": "subfinder+crtsh"},
+  {"name": "admin.example.com", "ips": ["203.0.113.30"], "cdn": "Cloudflare", "ports": [], "wildcard_dns": false, "source": "subfinder+crtsh"}
+]

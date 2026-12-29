@@ -1,0 +1,9 @@
+[
+  {"endpoint": "https://www.example.com/", "method": "GET", "source": "https://www.example.com/"},
+  {"endpoint": "https://www.example.com/about.html", "method": "GET", "source": "https://www.example.com/"},
+  {"endpoint": "https://api.example.com/v1/users?id=1", "method": "GET", "source": "https://api.example.com/"},
+  {"endpoint": "https://api.example.com/static/app.js", "method": "GET", "source": "https://api.example.com/"},
+  {"endpoint": "https://api.example.com/v1/internal/debug", "method": "GET", "source": "https://api.example.com/static/app.js"},
+  {"endpoint": "https://staging.example.com/admin/login.php", "method": "GET", "source": "https://staging.example.com/"},
+  {"endpoint": "https://evil-thirdparty.net/tracker.js", "method": "GET", "source": "https://www.example.com/"}
+]

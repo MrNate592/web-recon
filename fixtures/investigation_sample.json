@@ -1,0 +1,30 @@
+{
+  "investigations": [
+    {
+      "lead_id": "lead-001",
+      "verdict": "confirmed",
+      "summary": "GET /v1/users?id=<N> returns another user's full profile with no auth check -- confirmed IDOR.",
+      "evidence": [
+        "GET https://api.example.com/v1/users?id=1 -> 200, body contains id=1's profile",
+        "GET https://api.example.com/v1/users?id=2 -> 200, body contains a different user's profile, same unauthenticated request"
+      ],
+      "requests_made": [
+        {"method": "GET", "url": "https://api.example.com/v1/users?id=1", "status": 200, "note": "baseline: own-looking profile returned"},
+        {"method": "GET", "url": "https://api.example.com/v1/users?id=2", "status": 200, "note": "different user's profile returned, no auth required"}
+      ],
+      "stopped_reason": "submit_verdict"
+    },
+    {
+      "lead_id": "lead-002",
+      "verdict": "needs_manual_review",
+      "summary": "The exposed /admin/reset-all endpoint looks state-changing and likely destructive. Confirming it would require actually triggering a reset, which was not attempted. A human should verify its effect in a safe/staging context before invoking it.",
+      "evidence": [
+        "GET https://admin.example.com/admin/reset-all -> 405 Method Not Allowed, consistent with a POST/PUT-only destructive action -- not probed further"
+      ],
+      "requests_made": [
+        {"method": "GET", "url": "https://admin.example.com/admin/reset-all", "status": 405, "note": "method not allowed; likely state-changing, stopped rather than trying POST"}
+      ],
+      "stopped_reason": "submit_verdict"
+    }
+  ]
+}

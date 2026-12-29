@@ -1,0 +1,8 @@
+[
+  "example.com",
+  "www.example.com",
+  "api.example.com",
+  "staging.example.com",
+  "admin.example.com",
+  "internal-excluded.example.com"
+]

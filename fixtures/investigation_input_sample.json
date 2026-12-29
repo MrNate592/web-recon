@@ -1,0 +1,29 @@
+{
+  "scope_domains": ["*.example.com"],
+  "hosts": [],
+  "services": [],
+  "endpoints": [],
+  "leads": [
+    {
+      "id": "lead-001",
+      "target": "https://api.example.com/v1/users",
+      "hypothesis": "The id parameter looks sequential and unauthenticated -- possible IDOR exposing other users' profiles.",
+      "evidence": ["GET https://api.example.com/v1/users?id=1 returned 200 with no auth header sent"],
+      "priority": "high",
+      "suggested_agent": null
+    },
+    {
+      "id": "lead-002",
+      "target": "https://admin.example.com/admin/reset-all",
+      "hypothesis": "An unauthenticated reset-all endpoint is reachable and may be destructive.",
+      "evidence": ["GET https://admin.example.com/admin/reset-all is linked from robots.txt with no auth prompt"],
+      "priority": "critical",
+      "suggested_agent": null
+    }
+  ],
+  "meta": {
+    "dry_run": false,
+    "errors": [],
+    "blocked_events": []
+  }
+}

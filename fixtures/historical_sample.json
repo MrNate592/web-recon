@@ -1,0 +1,9 @@
+[
+  "https://www.example.com/",
+  "https://www.example.com/old-promo-2019.html",
+  "https://api.example.com/v1/users?id=1",
+  "https://api.example.com/v2/legacy-export",
+  "https://staging.example.com/debug.php",
+  "https://admin.example.com/old-login.jsp",
+  "not a url -- should be skipped silently"
+]

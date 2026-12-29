@@ -1,0 +1,5 @@
+[
+  {"name": "legacy-api.example.com", "ips": ["203.0.113.90"], "ports": [8080, 9200], "source": "uncover"},
+  {"name": "admin.example.com", "ips": ["203.0.113.30"], "ports": [27017], "source": "uncover"},
+  {"name": "unrelated-service.badhost.net", "ips": ["198.51.100.5"], "ports": [443], "source": "uncover"}
+]

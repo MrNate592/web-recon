@@ -1,0 +1,5 @@
+[
+  {"url": "https://www.example.com/backup", "method": "GET", "params": [], "auth_required": false, "source": "bruteforce"},
+  {"url": "https://api.example.com/.env", "method": "GET", "params": [], "auth_required": false, "source": "bruteforce"},
+  {"url": "https://admin.example.com/config.php", "method": "GET", "params": [], "auth_required": true, "source": "bruteforce"}
+]

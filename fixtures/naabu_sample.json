@@ -1,0 +1,7 @@
+[
+  {"host": "www.example.com", "ip": "93.184.216.34", "port": 443},
+  {"host": "www.example.com", "ip": "93.184.216.34", "port": 80},
+  {"host": "api.example.com", "ip": "203.0.113.10", "port": 443},
+  {"host": "admin.example.com", "ip": "203.0.113.30", "port": 22},
+  {"host": "admin.example.com", "ip": "203.0.113.30", "port": 443}
+]
